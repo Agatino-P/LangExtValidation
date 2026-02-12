@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Enums/Enums.csproj" />
+  <Project Path="LangExtValidation.Tests/LangExtValidation.Tests.csproj" />
+  <Project Path="Parsers/Parsers.csproj" />
+</Solution>

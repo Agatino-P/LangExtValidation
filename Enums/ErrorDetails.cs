@@ -1,0 +1,1 @@
+public record ErrorDetails(int Code, string Message, string RawValue);

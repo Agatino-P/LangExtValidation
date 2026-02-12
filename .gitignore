@@ -1,0 +1,11 @@
+bin/
+obj/
+/packages/
+riderModule.iml
+/_ReSharper.Caches/
+.idea/
+.vs/
+*.DotSettings.user
+.DS_Store
+
+MogoPractice.Wasm/wwwroot/lib/
